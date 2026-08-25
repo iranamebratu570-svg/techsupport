@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    @apply bg-gray-50 text-gray-900 font-sans;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::-webkit-scrollbar {
+    @apply w-1.5;
+  }
+ /* ::-webkit-scrollbar-track {
+    @apply bg-gray-100;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gray-400 rounded-full;
+  }*/
+
+::-webkit-scrollbar-track { background: var(--surface2); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-secondary {
+    @apply bg-white hover:bg-gray-50 text-gray-700 font-medium py-2 px-4 rounded-lg border border-gray-300 transition-colors duration-200 disabled:opacity-50;
+  }
+  .btn-danger {
+    @apply bg-red-600 hover:bg-red-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+  .btn-success {
+    @apply bg-green-600 hover:bg-green-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+  .input-field {
+    @apply w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent text-sm;
+  }
+  .card {
+    @apply bg-white rounded-xl shadow-sm border border-gray-100 p-6;
+  }
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+
+
+  :root {
+ /*--bg: #f8f9fa;        
+  --surface: #24242f; 
+  --surface2: #292936;  
+  --border: #2a2a38;  
+  --text: #f0f0f8;      
+  --text-muted: #7070a0;
+  --accent: #6c63ff;   
+  --accent2: #ff6b9d;  
+  --accent3: #00d4aa; */
+  
+  --bg: #040d1a;
+  --surface: #071528;
+  --surface2: #0c1e38;
+  --border: #1e3a5f;
+  --text: #e0f0ff;
+  --text-muted: #5b8ab5;
+  --text-dim: #2a5080;
+  --accent: #0ea5e9;
+  --accent-glow: rgba(14,165,233,0.25);
+  --accent2: #38bdf8;
+  --accent3: #06b6d4;
+  --danger: #ff4d6d;
+  --warning: #ffb347;
+  --success: #34d399;
+  }
+
+
+  .card-hover:hover {
+  border-color: var(--accent);
+  box-shadow: 0 0 30px rgba(14,165,233,0.2);
+  transform: translateY(-2px);
+}
+
+
+.btn-primary:hover {
+  background: #38bdf8;
+  box-shadow: 0 0 30px rgba(14,165,233,0.4);
+  transform: translateY(-1px);
+}
+}
